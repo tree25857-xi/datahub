@@ -1,14 +1,7 @@
 {
   "2026-12-05": {
-    "count": 2,
+    "count": 1,
     "images": [
-      {
-        "name": "e2e_thumb.png",
-        "path": "images/2026-12-05/e2e_thumb.png",
-        "thumb": "images/2026-12-05/thumb/e2e_thumb.jpg",
-        "id": "",
-        "created": "2026-12-06 02:37:59"
-      },
       {
         "name": "admin_rgba.png",
         "path": "images/2026-12-05/admin_rgba.png",
