@@ -53,56 +53,48 @@ with open('gallery.json', 'w', encoding='utf-8') as f:
 print(f"✅ gallery.json 已更新（{len(gallery_data)} 個日期）")
 PYEOF
 
-log "🧩 嵌入 index.html…"
-python3 - << 'PYEOF' || { echo "❌ index.html 嵌入失敗" >&2; exit 1; }
-import json
-
-with open('gallery.json', 'r', encoding='utf-8') as f:
-    gallery_raw = json.load(f)
-
+# ⚠️ 2026-12-05 修正：不再嵌入 JSON 到 index.html。
+#   原因：嵌入區塊（697–4320 行）與 loadGalleryData 函式（4215 行）在檔案裡交錯，
+#   且替換字串 `let galleryData = { dates: [] };` 只在第一次嵌入前匹配得到
+#   → 2026-10-24 之後嵌入從未生效（網站停更的真正原因）。
+#   現改為：index.html 用 fetch('site-gallery.json') 載入，gallery.json 保持
+#   「日期為 key 的 dict」格式（path/thumb 欄位必須保留，否則圖片路徑會消失）。
+log "🧩 產生 site-gallery.json…"
+python3 - << 'PYEOF2'
+import json, time, sys
+sys.path.insert(0, '/opt/xi/datahub-admin')
+from pathlib import Path
+REPO = Path('/opt/xi/datahub-work')
+raw = json.loads((REPO / 'gallery.json').read_text(encoding='utf-8'))
+if isinstance(raw, dict) and 'dates' in raw:
+    conv = {}
+    for d in raw['dates']:
+        conv[d['date']] = {'count': d.get('count', 0), 'images': d.get('images', [])}
+    raw = conv
 dates = []
-for date_str, data in sorted(gallery_raw.items(), reverse=True):
-    images = []
-    for img in data.get('images', []):
-        url = img.get('url', '')
-        if '/file/d/' in url:
-            file_id = url.split('/file/d/')[1].split('/')[0]
-            img['direct_url'] = f'https://drive.google.com/uc?export=view&id={file_id}'
-        images.append(img)
-    dates.append({'date': date_str, 'folder_id': '', 'count': data.get('count', 0), 'images': images})
+for date in sorted(raw.keys(), reverse=True):
+    imgs = []
+    for i in (raw[date].get('images') or []):
+        path = i.get('path') or ''
+        thumb = i.get('thumb') or path
+        if not path:
+            u = i.get('url') or ''
+            fid = u.split('/file/d/')[1].split('/')[0] if '/file/d/' in u else ''
+            path = ('https://drive.google.com/uc?export=view&id=%s' % fid) if fid else u
+            thumb = ('https://drive.google.com/thumbnail?id=%s&sz=s400' % fid) if fid else (i.get('thumbnail') or '')
+        imgs.append({'name': i.get('name',''),'url':path,'thumbnail':thumb,'direct_url':path})
+    dates.append({'date': date, 'count': len(imgs), 'images': imgs})
+(REPO / 'site-gallery.json').write_text(json.dumps({'updated': time.strftime('%Y-%m-%d %H:%M:%S'), 'dates': dates}, ensure_ascii=False), encoding='utf-8')
+print('  ✅ site-gallery.json: %d 個日期 / %d 張圖片' % (len(dates), sum(d['count'] for d in dates)))
+PYEOF2
 
-gallery_data = {'dates': dates}
-
-with open('index.html', 'r', encoding='utf-8') as f:
-    content = f.read()
-
-old1 = 'let galleryData = { dates: [] };'
-new1 = f'let galleryData = {json.dumps(gallery_data, ensure_ascii=False, indent=8)};'
-content = content.replace(old1, new1, 1)
-
-func_start = content.find('async function loadGalleryData()')
-if func_start != -1:
-    depth = 0
-    i = content.find('{', func_start)
-    while i < len(content):
-        if content[i] == '{':
-            depth += 1
-        elif content[i] == '}':
-            depth -= 1
-            if depth == 0:
-                break
-        i += 1
-    func_end = i + 1
-    new_func = '''function loadGalleryData() {
-            galleryData = JSON.parse(JSON.stringify(GALLERY_DATA));
-            populateDateSelector();
-            document.getElementById('update-time').textContent = new Date().toLocaleString('zh-TW');
-        }'''
-    content = content[:func_start] + new_func + content[func_end:]
-
-with open('index.html', 'w', encoding='utf-8') as f:
-    f.write(content)
-print(f"✅ index.html 已嵌入數據（{len(dates)} 個日期）")
+log "🧩 嵌入 index.html…"
+python3 - << 'PYEOF' || { echo "❌ index.html 檢查失敗" >&2; exit 1; }
+from pathlib import Path
+h = Path('/opt/xi/datahub-work/index.html').read_text(encoding='utf-8')
+assert 'site-gallery.json' in h, 'index.html 尚未改為 fetch site-gallery.json'
+print('✅ index.html 已是 fetch 模式（不需嵌入）')
+PYEOF
 PYEOF
 
 git add gallery.json index.html 2>/dev/null
