@@ -4876,5 +4876,17 @@
         "created": "2026-12-06 02:06:35"
       }
     ]
+  },
+  "2026-12-05": {
+    "count": 1,
+    "images": [
+      {
+        "name": "ts_probe.png",
+        "path": "images/2026-12-05/ts_probe.png",
+        "thumb": "images/2026-12-05/thumb/ts_probe.jpg",
+        "id": "",
+        "created": "2026-12-06 02:42:03"
+      }
+    ]
   }
 }
