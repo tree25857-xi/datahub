@@ -1,4 +1,23 @@
 {
+  "2026-12-05": {
+    "count": 2,
+    "images": [
+      {
+        "name": "e2e_thumb.png",
+        "path": "images/2026-12-05/e2e_thumb.png",
+        "thumb": "images/2026-12-05/thumb/e2e_thumb.jpg",
+        "id": "",
+        "created": "2026-12-06 02:37:59"
+      },
+      {
+        "name": "admin_rgba.png",
+        "path": "images/2026-12-05/admin_rgba.png",
+        "thumb": "images/2026-12-05/thumb/admin_rgba.jpg",
+        "id": "",
+        "created": "2026-12-06 02:38:17"
+      }
+    ]
+  },
   "2026-10-27": {
     "count": 3,
     "images": [
@@ -4874,18 +4893,6 @@
         "thumb": "images/2026-03-30/thumb/vis_taifex_1900.jpg",
         "id": "1w8RpnUkhPF6VGweIyfP-6YZFz49L8gnT",
         "created": "2026-12-06 02:06:35"
-      }
-    ]
-  },
-  "2026-12-05": {
-    "count": 1,
-    "images": [
-      {
-        "name": "e2e_thumb.png",
-        "path": "images/2026-12-05/e2e_thumb.png",
-        "thumb": "images/2026-12-05/thumb/e2e_thumb.jpg",
-        "id": "",
-        "created": "2026-12-06 02:37:59"
       }
     ]
   }
