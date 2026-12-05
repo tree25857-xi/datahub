@@ -5008,5 +5008,17 @@
         "created": "2026-12-06 02:09:32"
       }
     ]
+  },
+  "2026-12-05": {
+    "count": 1,
+    "images": [
+      {
+        "name": "e2e_probe.png",
+        "path": "images/2026-12-05/e2e_probe.png",
+        "thumb": "images/2026-12-05/e2e_probe.png",
+        "id": "",
+        "created": "2026-12-06 02:13:41"
+      }
+    ]
   }
 }
