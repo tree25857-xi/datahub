@@ -1871,7 +1871,7 @@
       },
       {
         "id": "1wSjI8bXOPWtTohSy1LBq5V1DODzUoUWC",
-        "name": "2026-08-14_datastudio_2000.png",
+        "name": "2026-08-14_datastudio_2000_93587.png",
         "mimeType": "image/png",
         "created": "2026-08-14T09:01:19",
         "url": "https://drive.google.com/file/d/1wSjI8bXOPWtTohSy1LBq5V1DODzUoUWC/view?usp=drivesdk",
@@ -1881,7 +1881,7 @@
       },
       {
         "id": "1WXS56wE2OL84LeHDufUJvSkpVJek0KBW",
-        "name": "2026-08-14_banker_open_1300.png",
+        "name": "2026-08-14_banker_open_1300_93588.png",
         "mimeType": "image/png",
         "created": "2026-08-14T09:01:17",
         "url": "https://drive.google.com/file/d/1WXS56wE2OL84LeHDufUJvSkpVJek0KBW/view?usp=drivesdk",
@@ -1891,7 +1891,7 @@
       },
       {
         "id": "1TbknNO-M29x5ryZxZGig1yQFd-KiVUMJ",
-        "name": "2026-08-14_banker_net_1300.png",
+        "name": "2026-08-14_banker_net_1300_93588.png",
         "mimeType": "image/png",
         "created": "2026-08-14T09:01:15",
         "url": "https://drive.google.com/file/d/1TbknNO-M29x5ryZxZGig1yQFd-KiVUMJ/view?usp=drivesdk",
@@ -2076,7 +2076,7 @@
       },
       {
         "id": "1NGT01OawfAp1OmjLP1HFBOoiZedfsb6v",
-        "name": "2026-08-07_datastudio_2000.png",
+        "name": "2026-08-07_datastudio_2000_93578.png",
         "mimeType": "image/png",
         "created": "2026-08-06T19:27:44",
         "url": "https://drive.google.com/file/d/1NGT01OawfAp1OmjLP1HFBOoiZedfsb6v/view?usp=drivesdk",
@@ -2086,7 +2086,7 @@
       },
       {
         "id": "1inDAaQdXDUCyCTkA1Iy5Z4FKYZYokeEt",
-        "name": "2026-08-07_banker_open_1300.png",
+        "name": "2026-08-07_banker_open_1300_93578.png",
         "mimeType": "image/png",
         "created": "2026-08-06T19:27:42",
         "url": "https://drive.google.com/file/d/1inDAaQdXDUCyCTkA1Iy5Z4FKYZYokeEt/view?usp=drivesdk",
@@ -2096,7 +2096,7 @@
       },
       {
         "id": "1IFWAzmmvvYSYwKMm_IL0_WCYiWLxEtAg",
-        "name": "2026-08-07_banker_net_1300.png",
+        "name": "2026-08-07_banker_net_1300_93579.png",
         "mimeType": "image/png",
         "created": "2026-08-06T19:27:40",
         "url": "https://drive.google.com/file/d/1IFWAzmmvvYSYwKMm_IL0_WCYiWLxEtAg/view?usp=drivesdk",
@@ -2422,7 +2422,7 @@
     ]
   },
   "2026-07-24": {
-    "count": 6,
+    "count": 4,
     "images": [
       {
         "id": "14I9hMIYUUWxyR6RZGPtn5_iZyxkStvF8",
@@ -2456,33 +2456,13 @@
       },
       {
         "id": "1ensIDccSMVOQxejjTWoAmFvMKnPzIOOg",
-        "name": "2026-07-24_datastudio_2000.png",
+        "name": "2026-07-24_datastudio_2000_93557.png",
         "mimeType": "image/png",
         "created": "2026-07-24T07:16:28",
         "url": "https://drive.google.com/file/d/1ensIDccSMVOQxejjTWoAmFvMKnPzIOOg/view?usp=drivesdk",
         "thumbnail": "https://drive.google.com/thumbnail?id=1ensIDccSMVOQxejjTWoAmFvMKnPzIOOg&sz=s400",
         "path": "images/2026-07-24/2026-07-24_datastudio_2000_93557.png",
         "thumb": "images/2026-07-24/thumb/2026-07-24_datastudio_2000_93557.jpg"
-      },
-      {
-        "id": "1VM0_EWVqJpMa6vClPWYAGMy7gKkKnWER",
-        "name": "2026-07-24_banker_open_1300.png",
-        "mimeType": "image/png",
-        "created": "2026-07-24T07:16:25",
-        "url": "https://drive.google.com/file/d/1VM0_EWVqJpMa6vClPWYAGMy7gKkKnWER/view?usp=drivesdk",
-        "thumbnail": "https://drive.google.com/thumbnail?id=1VM0_EWVqJpMa6vClPWYAGMy7gKkKnWER&sz=s400",
-        "path": "images/2026-07-24/2026-07-24_banker_open_1300_93558.png",
-        "thumb": "images/2026-07-24/thumb/2026-07-24_banker_open_1300_93558.jpg"
-      },
-      {
-        "id": "16ZTFQwwqkBXQ-rso6D6MHuw2FVS8MEuV",
-        "name": "2026-07-24_banker_net_1300.png",
-        "mimeType": "image/png",
-        "created": "2026-07-24T07:16:23",
-        "url": "https://drive.google.com/file/d/16ZTFQwwqkBXQ-rso6D6MHuw2FVS8MEuV/view?usp=drivesdk",
-        "thumbnail": "https://drive.google.com/thumbnail?id=16ZTFQwwqkBXQ-rso6D6MHuw2FVS8MEuV&sz=s400",
-        "path": "images/2026-07-24/2026-07-24_banker_net_1300_93558.png",
-        "thumb": "images/2026-07-24/thumb/2026-07-24_banker_net_1300_93558.jpg"
       }
     ]
   },
@@ -2592,7 +2572,7 @@
     ]
   },
   "2026-07-20": {
-    "count": 6,
+    "count": 5,
     "images": [
       {
         "id": "1f0M4oRYzGFLON6ffg4fo64SU1vtn1tAJ",
@@ -2625,18 +2605,8 @@
         "thumb": "images/2026-07-20/thumb/2026-07-20_banker_net_1300.jpg"
       },
       {
-        "id": "144B1-b0BwFPeTHisKDZpYlW5vVb8W35n",
-        "name": "2026-07-20_datastudio_2000.png",
-        "mimeType": "image/png",
-        "created": "2026-07-20T10:10:17",
-        "url": "https://drive.google.com/file/d/144B1-b0BwFPeTHisKDZpYlW5vVb8W35n/view?usp=drivesdk",
-        "thumbnail": "https://drive.google.com/thumbnail?id=144B1-b0BwFPeTHisKDZpYlW5vVb8W35n&sz=s400",
-        "path": "images/2026-07-20/2026-07-20_datastudio_2000_93547.png",
-        "thumb": "images/2026-07-20/thumb/2026-07-20_datastudio_2000_93547.jpg"
-      },
-      {
         "id": "19AijucUrB2ZSWKjbsFf232Fktr5G5Vbl",
-        "name": "2026-07-20_banker_open_1300.png",
+        "name": "2026-07-20_banker_open_1300_93548.png",
         "mimeType": "image/png",
         "created": "2026-07-20T10:10:15",
         "url": "https://drive.google.com/file/d/19AijucUrB2ZSWKjbsFf232Fktr5G5Vbl/view?usp=drivesdk",
@@ -2646,7 +2616,7 @@
       },
       {
         "id": "1Pd8LCfaouprIB6bdJJd3mo7bnFfoJUjG",
-        "name": "2026-07-20_banker_net_1300.png",
+        "name": "2026-07-20_banker_net_1300_93549.png",
         "mimeType": "image/png",
         "created": "2026-07-20T10:10:12",
         "url": "https://drive.google.com/file/d/1Pd8LCfaouprIB6bdJJd3mo7bnFfoJUjG/view?usp=drivesdk",
@@ -3077,11 +3047,11 @@
     ]
   },
   "2026-06-30": {
-    "count": 4,
+    "count": 3,
     "images": [
       {
         "id": "1CJdg7aWrBZ2hxYDYmx4AhNFl8t8nHJ0P",
-        "name": "2026-06-30_datastudio_2000.png ",
+        "name": "2026-06-30_datastudio_2000.png",
         "mimeType": "image/png",
         "created": "2026-07-01T02:38:01",
         "url": "https://drive.google.com/file/d/1CJdg7aWrBZ2hxYDYmx4AhNFl8t8nHJ0P/view?usp=drivesdk",
@@ -3108,13 +3078,6 @@
         "thumbnail": "https://drive.google.com/thumbnail?id=1sbfgWBajuZDzhJnkUosbLZv0Op5uhzK0&sz=s400",
         "path": "images/2026-06-30/2026-06-30_banker_net_1300.png",
         "thumb": "images/2026-06-30/thumb/2026-06-30_banker_net_1300.jpg"
-      },
-      {
-        "name": "2026-06-30_datastudio_2000_94148.png",
-        "path": "images/2026-06-30/2026-06-30_datastudio_2000_94148.png",
-        "thumb": "images/2026-06-30/thumb/2026-06-30_datastudio_2000_94148.jpg",
-        "id": "1CJdg7aWrBZ2hxYDYmx4AhNFl8t8nHJ0P",
-        "created": "2026-12-06 02:09:08"
       }
     ]
   },
@@ -3802,7 +3765,7 @@
       {
         "name": "2026-06-01_datastudio_2000.png",
         "path": "images/2026-06-01/2026-06-01_datastudio_2000.png",
-        "thumb": "images/2026-06-01/2026-06-01_datastudio_2000.png",
+        "thumb": "images/2026-06-01/thumb/2026-06-01_datastudio_2000.jpg",
         "id": "1V03In573s5ZqX6n6vr8NkQmQz4ypQR09",
         "created": "2026-12-06 02:08:55"
       }
@@ -3887,7 +3850,7 @@
     ]
   },
   "2026-05-26": {
-    "count": 6,
+    "count": 4,
     "images": [
       {
         "name": "2026-05-26_banker_net_1300.png",
@@ -3897,25 +3860,11 @@
         "created": "2026-12-06 02:08:45"
       },
       {
-        "name": "2026-05-26_banker_net_1300_94126.png",
-        "path": "images/2026-05-26/2026-05-26_banker_net_1300_94126.png",
-        "thumb": "images/2026-05-26/thumb/2026-05-26_banker_net_1300_94126.jpg",
-        "id": "1z4q4hZqM_oS5CnUTo5GZmCvUcG47x0vi",
-        "created": "2026-12-06 02:08:46"
-      },
-      {
         "name": "2026-05-26_banker_open_1300.png",
         "path": "images/2026-05-26/2026-05-26_banker_open_1300.png",
         "thumb": "images/2026-05-26/thumb/2026-05-26_banker_open_1300.jpg",
         "id": "1lJIVEQMddpVuZknCCIuYYzK-JtfKovVe",
         "created": "2026-12-06 02:08:46"
-      },
-      {
-        "name": "2026-05-26_banker_open_1300_94127.png",
-        "path": "images/2026-05-26/2026-05-26_banker_open_1300_94127.png",
-        "thumb": "images/2026-05-26/thumb/2026-05-26_banker_open_1300_94127.jpg",
-        "id": "1PNP5usjCH9jLPyOykSCNcSSVfqgQDd9S",
-        "created": "2026-12-06 02:08:47"
       },
       {
         "name": "2026-05-26_datastudio_2000.png",
@@ -4012,20 +3961,13 @@
     ]
   },
   "2026-05-20": {
-    "count": 6,
+    "count": 3,
     "images": [
       {
         "name": "2026-05-20_banker_net_1300.png",
         "path": "images/2026-05-20/2026-05-20_banker_net_1300.png",
         "thumb": "images/2026-05-20/thumb/2026-05-20_banker_net_1300.jpg",
         "id": "1t6htE6Xb93Ul-dqhhapQ4w8ugcHpDSVy",
-        "created": "2026-12-06 02:08:35"
-      },
-      {
-        "name": "2026-05-20_banker_net_1300_94115.png",
-        "path": "images/2026-05-20/2026-05-20_banker_net_1300_94115.png",
-        "thumb": "images/2026-05-20/thumb/2026-05-20_banker_net_1300_94115.jpg",
-        "id": "1HELqVUTUno3i8Bj1pYhPW-uwEeVZgycI",
         "created": "2026-12-06 02:08:35"
       },
       {
@@ -4036,25 +3978,11 @@
         "created": "2026-12-06 02:08:36"
       },
       {
-        "name": "2026-05-20_banker_open_1300_94116.png",
-        "path": "images/2026-05-20/2026-05-20_banker_open_1300_94116.png",
-        "thumb": "images/2026-05-20/thumb/2026-05-20_banker_open_1300_94116.jpg",
-        "id": "1iSHISNWcEN0fUp55KKlKRpF8KNJmdsqp",
-        "created": "2026-12-06 02:08:36"
-      },
-      {
         "name": "2026-05-20_datastudio_2000.png",
         "path": "images/2026-05-20/2026-05-20_datastudio_2000.png",
         "thumb": "images/2026-05-20/thumb/2026-05-20_datastudio_2000.jpg",
         "id": "1zmS-qO_VnyQ3khtFW0kFUIrOaDmNuIA2",
         "created": "2026-12-06 02:08:37"
-      },
-      {
-        "name": "2026-05-20_datastudio_2000_94118.png",
-        "path": "images/2026-05-20/2026-05-20_datastudio_2000_94118.png",
-        "thumb": "images/2026-05-20/thumb/2026-05-20_datastudio_2000_94118.jpg",
-        "id": "1kjn5E4EZULb-TSNqLX0oCyyhKkaoAPJN",
-        "created": "2026-12-06 02:08:38"
       }
     ]
   },
@@ -4163,7 +4091,7 @@
     ]
   },
   "2026-05-13": {
-    "count": 4,
+    "count": 3,
     "images": [
       {
         "name": "2026-05-13_banker_net_1300.png",
@@ -4185,13 +4113,6 @@
         "thumb": "images/2026-05-13/thumb/2026-05-13_datastudio_2000.jpg",
         "id": "1zRKGaYDQmy0dB7elhWsOH1iSUnn1Bgyx",
         "created": "2026-12-06 02:08:25"
-      },
-      {
-        "name": "2026-05-13_datastudio_2000_94106.png",
-        "path": "images/2026-05-13/2026-05-13_datastudio_2000_94106.png",
-        "thumb": "images/2026-05-13/thumb/2026-05-13_datastudio_2000_94106.jpg",
-        "id": "1UsZ6HaCfSbrUMrBgnZwHw_5AeY1OHYRE",
-        "created": "2026-12-06 02:08:26"
       }
     ]
   },
@@ -4404,7 +4325,7 @@
     ]
   },
   "2026-04-29": {
-    "count": 10,
+    "count": 4,
     "images": [
       {
         "name": "2026-04-29_banker_net_1300.png",
@@ -4414,38 +4335,10 @@
         "created": "2026-12-06 02:08:02"
       },
       {
-        "name": "2026-04-29_banker_net_1300_94082.png",
-        "path": "images/2026-04-29/2026-04-29_banker_net_1300_94082.png",
-        "thumb": "images/2026-04-29/thumb/2026-04-29_banker_net_1300_94082.jpg",
-        "id": "1HFC0L0qT92NOu1_R2NXD9F2c8ks6Y4lP",
-        "created": "2026-12-06 02:08:02"
-      },
-      {
-        "name": "2026-04-29_banker_net_1300_94083.png",
-        "path": "images/2026-04-29/2026-04-29_banker_net_1300_94083.png",
-        "thumb": "images/2026-04-29/thumb/2026-04-29_banker_net_1300_94083.jpg",
-        "id": "11kUSmMCBIFZ4B1FpZf-ls3sRrp8a416W",
-        "created": "2026-12-06 02:08:03"
-      },
-      {
         "name": "2026-04-29_banker_open_1300.png",
         "path": "images/2026-04-29/2026-04-29_banker_open_1300.png",
         "thumb": "images/2026-04-29/thumb/2026-04-29_banker_open_1300.jpg",
         "id": "1o2WDoX4Rk2iDDu46o9mqEhg9sq-pXiaP",
-        "created": "2026-12-06 02:08:04"
-      },
-      {
-        "name": "2026-04-29_banker_open_1300_94084.png",
-        "path": "images/2026-04-29/2026-04-29_banker_open_1300_94084.png",
-        "thumb": "images/2026-04-29/thumb/2026-04-29_banker_open_1300_94084.jpg",
-        "id": "19QrKH2NJo3IcPeOypVtaQeOxInwltxub",
-        "created": "2026-12-06 02:08:04"
-      },
-      {
-        "name": "2026-04-29_banker_open_1300_94084.png",
-        "path": "images/2026-04-29/2026-04-29_banker_open_1300_94084.png",
-        "thumb": "images/2026-04-29/thumb/2026-04-29_banker_open_1300_94084.jpg",
-        "id": "1Ig_F3Ztl2pT8t8Bzu9xIe_Ie14QhgtEW",
         "created": "2026-12-06 02:08:04"
       },
       {
@@ -4456,25 +4349,11 @@
         "created": "2026-12-06 02:08:05"
       },
       {
-        "name": "2026-04-29_datastudio_1900_94085.png",
-        "path": "images/2026-04-29/2026-04-29_datastudio_1900_94085.png",
-        "thumb": "images/2026-04-29/thumb/2026-04-29_datastudio_1900_94085.jpg",
-        "id": "1oZy0uksyt8D39CHrxiUGFNjIKgEEBGwp",
-        "created": "2026-12-06 02:08:06"
-      },
-      {
         "name": "2026-04-29_datastudio_2000.png",
         "path": "images/2026-04-29/2026-04-29_datastudio_2000.png",
         "thumb": "images/2026-04-29/thumb/2026-04-29_datastudio_2000.jpg",
         "id": "1NCvFdDKuXS_V5x3yjFPxheGiO2y5s7pY",
         "created": "2026-12-06 02:08:06"
-      },
-      {
-        "name": "2026-04-29_datastudio_2000_94087.png",
-        "path": "images/2026-04-29/2026-04-29_datastudio_2000_94087.png",
-        "thumb": "images/2026-04-29/thumb/2026-04-29_datastudio_2000_94087.jpg",
-        "id": "1OBEXGdVT9t2G6fqNvV4QAVUX607BuWqJ",
-        "created": "2026-12-06 02:08:07"
       }
     ]
   },
@@ -4947,7 +4826,7 @@
     ]
   },
   "2026-03-31": {
-    "count": 6,
+    "count": 5,
     "images": [
       {
         "name": "banker_net_1200.png",
@@ -4983,13 +4862,6 @@
         "thumb": "images/2026-03-31/thumb/vis_updated_1900.jpg",
         "id": "1zOh6dxsFAiPfGmzeOR_5howj7p8Wydeb",
         "created": "2026-12-06 02:06:38"
-      },
-      {
-        "name": "vis_updated_2500.png",
-        "path": "images/2026-03-31/vis_updated_2500.png",
-        "thumb": "images/2026-03-31/thumb/vis_updated_2500.jpg",
-        "id": "1lwprGTNH17-IG5ZOytFG2BkxeDrgDpFz",
-        "created": "2026-12-06 02:06:39"
       }
     ]
   },
