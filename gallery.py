@@ -16,7 +16,11 @@ except ImportError:
     GOOGLE_API_AVAILABLE = False
 
 # Google Drive 設定
-FOLDER_ID = "1R_sojJTif-X7wwTGDaoXFozqTH7fQCgW"
+# 🔴 2026-12-06 換成新的圖庫位置：1ZueFVXNSrcn1VIiSb4J6kc3q1XV_r92Q
+#    舊的 1R_sojJTif-X7wwTGDaoXFozqTH7fQCgW 已停用（該資料夾只有 2026-03~10 的資料）。
+#    ⚠️ 新資料夾的子資料夾命名是「MM月DD日」（沒有年份），且同一資料夾內
+#       可能混有不同年份的檔 → 日期必須以【檔名前綴】為準，不能用資料夾名。
+FOLDER_ID = "1ZueFVXNSrcn1VIiSb4J6kc3q1XV_r92Q"
 CREDENTIALS_PATH = os.path.join(os.path.dirname(__file__), "service_account.json")
 
 def get_credentials():

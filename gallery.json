@@ -4876,5 +4876,950 @@
         "created": "2026-12-06 02:06:35"
       }
     ]
+  },
+  "2026-07-10": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-07-10_banker_net_1300.png",
+        "id": "14vZ3wvw6jrqIUiCxsBgp58j_Rdq7kg5d",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=14vZ3wvw6jrqIUiCxsBgp58j_Rdq7kg5d",
+        "thumbnail": "https://drive.google.com/thumbnail?id=14vZ3wvw6jrqIUiCxsBgp58j_Rdq7kg5d&sz=s400",
+        "path": "images/2026-07-10/2026-07-10_banker_net_1300.png",
+        "thumb": "images/2026-07-10/thumb/2026-07-10_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-07-10_banker_open_1300.png",
+        "id": "1jiG6djjJT5YcM4gT4ovPuU473US7mcc5",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1jiG6djjJT5YcM4gT4ovPuU473US7mcc5",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1jiG6djjJT5YcM4gT4ovPuU473US7mcc5&sz=s400",
+        "path": "images/2026-07-10/2026-07-10_banker_open_1300.png",
+        "thumb": "images/2026-07-10/thumb/2026-07-10_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-07-10_datastudio_2000.png",
+        "id": "1KladMignbZXWmkDKumdJTYXMDhXvfe7D",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1KladMignbZXWmkDKumdJTYXMDhXvfe7D",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1KladMignbZXWmkDKumdJTYXMDhXvfe7D&sz=s400",
+        "path": "images/2026-07-10/2026-07-10_datastudio_2000.png",
+        "thumb": "images/2026-07-10/thumb/2026-07-10_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-10-29": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-10-29_banker_net_1300.png",
+        "id": "1IY9Vh5GWAFUtvo0-P4c9ynof8hwvn9Di",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1IY9Vh5GWAFUtvo0-P4c9ynof8hwvn9Di",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1IY9Vh5GWAFUtvo0-P4c9ynof8hwvn9Di&sz=s400",
+        "path": "images/2026-10-29/2026-10-29_banker_net_1300.png",
+        "thumb": "images/2026-10-29/thumb/2026-10-29_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-10-29_banker_open_1300.png",
+        "id": "1gzTxGUiEK2ti1u3j_lC13cnz2RCHZM8D",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1gzTxGUiEK2ti1u3j_lC13cnz2RCHZM8D",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1gzTxGUiEK2ti1u3j_lC13cnz2RCHZM8D&sz=s400",
+        "path": "images/2026-10-29/2026-10-29_banker_open_1300.png",
+        "thumb": "images/2026-10-29/thumb/2026-10-29_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-10-29_datastudio_2000.png",
+        "id": "1Irc5Mur4SbYl_lX1oUvTpI73yHTEG0Gq",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1Irc5Mur4SbYl_lX1oUvTpI73yHTEG0Gq",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1Irc5Mur4SbYl_lX1oUvTpI73yHTEG0Gq&sz=s400",
+        "path": "images/2026-10-29/2026-10-29_datastudio_2000.png",
+        "thumb": "images/2026-10-29/thumb/2026-10-29_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-10-30": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-10-30_banker_net_1300.png",
+        "id": "18PR2CotCQfsldgTv9kfTymo82RzDa6aR",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=18PR2CotCQfsldgTv9kfTymo82RzDa6aR",
+        "thumbnail": "https://drive.google.com/thumbnail?id=18PR2CotCQfsldgTv9kfTymo82RzDa6aR&sz=s400",
+        "path": "images/2026-10-30/2026-10-30_banker_net_1300.png",
+        "thumb": "images/2026-10-30/thumb/2026-10-30_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-10-30_banker_open_1300.png",
+        "id": "1mbVufhehXWf2PrqN--3sAifJk1OCOq9H",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1mbVufhehXWf2PrqN--3sAifJk1OCOq9H",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1mbVufhehXWf2PrqN--3sAifJk1OCOq9H&sz=s400",
+        "path": "images/2026-10-30/2026-10-30_banker_open_1300.png",
+        "thumb": "images/2026-10-30/thumb/2026-10-30_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-10-30_datastudio_2000.png",
+        "id": "1hHnZnwgcuZ2Pk9mEz4FCOrLCayCFEEmv",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1hHnZnwgcuZ2Pk9mEz4FCOrLCayCFEEmv",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1hHnZnwgcuZ2Pk9mEz4FCOrLCayCFEEmv&sz=s400",
+        "path": "images/2026-10-30/2026-10-30_datastudio_2000.png",
+        "thumb": "images/2026-10-30/thumb/2026-10-30_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-02": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-02_banker_net_1300.png",
+        "id": "1GVMsnvj8SqQi-VaX91rJh5P03eA-4yBM",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1GVMsnvj8SqQi-VaX91rJh5P03eA-4yBM",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1GVMsnvj8SqQi-VaX91rJh5P03eA-4yBM&sz=s400",
+        "path": "images/2026-11-02/2026-11-02_banker_net_1300.png",
+        "thumb": "images/2026-11-02/thumb/2026-11-02_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-02_banker_open_1300.png",
+        "id": "1PcEfFc6PObH05jETc5BVu3Hu3qhax6wk",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1PcEfFc6PObH05jETc5BVu3Hu3qhax6wk",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1PcEfFc6PObH05jETc5BVu3Hu3qhax6wk&sz=s400",
+        "path": "images/2026-11-02/2026-11-02_banker_open_1300.png",
+        "thumb": "images/2026-11-02/thumb/2026-11-02_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-02_datastudio_2000.png",
+        "id": "1REC6F9GvaZwp9kkxpnayuKTQN8mQWEtK",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1REC6F9GvaZwp9kkxpnayuKTQN8mQWEtK",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1REC6F9GvaZwp9kkxpnayuKTQN8mQWEtK&sz=s400",
+        "path": "images/2026-11-02/2026-11-02_datastudio_2000.png",
+        "thumb": "images/2026-11-02/thumb/2026-11-02_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-03": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-03_banker_net_1300.png",
+        "id": "1Xyw8QfKcR11JWOpyJLJRN2ttBHFMH09g",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1Xyw8QfKcR11JWOpyJLJRN2ttBHFMH09g",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1Xyw8QfKcR11JWOpyJLJRN2ttBHFMH09g&sz=s400",
+        "path": "images/2026-11-03/2026-11-03_banker_net_1300.png",
+        "thumb": "images/2026-11-03/thumb/2026-11-03_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-03_banker_open_1300.png",
+        "id": "19KOPGJvPsOK9Aq-8rOOk0JasAzJ9ioxx",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=19KOPGJvPsOK9Aq-8rOOk0JasAzJ9ioxx",
+        "thumbnail": "https://drive.google.com/thumbnail?id=19KOPGJvPsOK9Aq-8rOOk0JasAzJ9ioxx&sz=s400",
+        "path": "images/2026-11-03/2026-11-03_banker_open_1300.png",
+        "thumb": "images/2026-11-03/thumb/2026-11-03_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-03_datastudio_2000.png",
+        "id": "1SZRiKwujOs6MBjCt03tkLeKbld6bc-XC",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1SZRiKwujOs6MBjCt03tkLeKbld6bc-XC",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1SZRiKwujOs6MBjCt03tkLeKbld6bc-XC&sz=s400",
+        "path": "images/2026-11-03/2026-11-03_datastudio_2000.png",
+        "thumb": "images/2026-11-03/thumb/2026-11-03_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-05": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-05_banker_net_1300.png",
+        "id": "1Ta_QUSln9oAyK6c6yavQ2TwklhRtZBTS",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1Ta_QUSln9oAyK6c6yavQ2TwklhRtZBTS",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1Ta_QUSln9oAyK6c6yavQ2TwklhRtZBTS&sz=s400",
+        "path": "images/2026-11-05/2026-11-05_banker_net_1300.png",
+        "thumb": "images/2026-11-05/thumb/2026-11-05_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-05_banker_open_1300.png",
+        "id": "1SBiEo4emuSVHSSIbLGEHijuf8Xee9EgN",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1SBiEo4emuSVHSSIbLGEHijuf8Xee9EgN",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1SBiEo4emuSVHSSIbLGEHijuf8Xee9EgN&sz=s400",
+        "path": "images/2026-11-05/2026-11-05_banker_open_1300.png",
+        "thumb": "images/2026-11-05/thumb/2026-11-05_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-05_datastudio_2000.png",
+        "id": "1ZnOxDS9UiwK0iUlNw6oD7tbQCGzmP9_D",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1ZnOxDS9UiwK0iUlNw6oD7tbQCGzmP9_D",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1ZnOxDS9UiwK0iUlNw6oD7tbQCGzmP9_D&sz=s400",
+        "path": "images/2026-11-05/2026-11-05_datastudio_2000.png",
+        "thumb": "images/2026-11-05/thumb/2026-11-05_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-06": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-06_banker_net_1300.png",
+        "id": "1C9JFZ_KAnLYuy24vLZdDYFF1GVaxWZBa",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1C9JFZ_KAnLYuy24vLZdDYFF1GVaxWZBa",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1C9JFZ_KAnLYuy24vLZdDYFF1GVaxWZBa&sz=s400",
+        "path": "images/2026-11-06/2026-11-06_banker_net_1300.png",
+        "thumb": "images/2026-11-06/thumb/2026-11-06_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-06_banker_open_1300.png",
+        "id": "1jbQxCe5YqAcAvuI9XPhTuesW-E7ovZ7f",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1jbQxCe5YqAcAvuI9XPhTuesW-E7ovZ7f",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1jbQxCe5YqAcAvuI9XPhTuesW-E7ovZ7f&sz=s400",
+        "path": "images/2026-11-06/2026-11-06_banker_open_1300.png",
+        "thumb": "images/2026-11-06/thumb/2026-11-06_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-06_datastudio_2000.png",
+        "id": "1MdKNAD93yks2at8YBVafWvi6HKZH2b_s",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1MdKNAD93yks2at8YBVafWvi6HKZH2b_s",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1MdKNAD93yks2at8YBVafWvi6HKZH2b_s&sz=s400",
+        "path": "images/2026-11-06/2026-11-06_datastudio_2000.png",
+        "thumb": "images/2026-11-06/thumb/2026-11-06_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-09": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-09_banker_net_1300.png",
+        "id": "1Wv3t1alEtmY34ZSsoL7CoQo-0a695EF5",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1Wv3t1alEtmY34ZSsoL7CoQo-0a695EF5",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1Wv3t1alEtmY34ZSsoL7CoQo-0a695EF5&sz=s400",
+        "path": "images/2026-11-09/2026-11-09_banker_net_1300.png",
+        "thumb": "images/2026-11-09/thumb/2026-11-09_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-09_banker_open_1300.png",
+        "id": "1miHiWo-lFk85Wu20ON5B2Hox8Pc5cGYz",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1miHiWo-lFk85Wu20ON5B2Hox8Pc5cGYz",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1miHiWo-lFk85Wu20ON5B2Hox8Pc5cGYz&sz=s400",
+        "path": "images/2026-11-09/2026-11-09_banker_open_1300.png",
+        "thumb": "images/2026-11-09/thumb/2026-11-09_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-09_datastudio_2000.png",
+        "id": "13L3gOelCmX6SkyjJu2DZi7GqZ3gY0cNR",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=13L3gOelCmX6SkyjJu2DZi7GqZ3gY0cNR",
+        "thumbnail": "https://drive.google.com/thumbnail?id=13L3gOelCmX6SkyjJu2DZi7GqZ3gY0cNR&sz=s400",
+        "path": "images/2026-11-09/2026-11-09_datastudio_2000.png",
+        "thumb": "images/2026-11-09/thumb/2026-11-09_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-10": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-10_banker_net_1300.png",
+        "id": "1o2IH-AJAH0cHCUohaLQ27ll36mL9-T4d",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1o2IH-AJAH0cHCUohaLQ27ll36mL9-T4d",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1o2IH-AJAH0cHCUohaLQ27ll36mL9-T4d&sz=s400",
+        "path": "images/2026-11-10/2026-11-10_banker_net_1300.png",
+        "thumb": "images/2026-11-10/thumb/2026-11-10_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-10_banker_open_1300.png",
+        "id": "1QMzqY-B_8J4JWzWGsG80-r4AaL9jO-js",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1QMzqY-B_8J4JWzWGsG80-r4AaL9jO-js",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1QMzqY-B_8J4JWzWGsG80-r4AaL9jO-js&sz=s400",
+        "path": "images/2026-11-10/2026-11-10_banker_open_1300.png",
+        "thumb": "images/2026-11-10/thumb/2026-11-10_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-10_datastudio_2000.png",
+        "id": "1tQYviH_rXpng_jlakYgyPOR3RvravNfj",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1tQYviH_rXpng_jlakYgyPOR3RvravNfj",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1tQYviH_rXpng_jlakYgyPOR3RvravNfj&sz=s400",
+        "path": "images/2026-11-10/2026-11-10_datastudio_2000.png",
+        "thumb": "images/2026-11-10/thumb/2026-11-10_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-11": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-11_banker_net_1300.png",
+        "id": "1fUzlMASEUxbR070dRrp_DXQxvtEyaiDY",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1fUzlMASEUxbR070dRrp_DXQxvtEyaiDY",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1fUzlMASEUxbR070dRrp_DXQxvtEyaiDY&sz=s400",
+        "path": "images/2026-11-11/2026-11-11_banker_net_1300.png",
+        "thumb": "images/2026-11-11/thumb/2026-11-11_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-11_banker_open_1300.png",
+        "id": "1sJaYMmKlGmZ-AKMfjN_UvgoTNVB5ZT_I",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1sJaYMmKlGmZ-AKMfjN_UvgoTNVB5ZT_I",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1sJaYMmKlGmZ-AKMfjN_UvgoTNVB5ZT_I&sz=s400",
+        "path": "images/2026-11-11/2026-11-11_banker_open_1300.png",
+        "thumb": "images/2026-11-11/thumb/2026-11-11_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-11_datastudio_2000.png",
+        "id": "1bZIxfoUjXi6FwwADvtbb-SZ-kk1Nxwxx",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1bZIxfoUjXi6FwwADvtbb-SZ-kk1Nxwxx",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1bZIxfoUjXi6FwwADvtbb-SZ-kk1Nxwxx&sz=s400",
+        "path": "images/2026-11-11/2026-11-11_datastudio_2000.png",
+        "thumb": "images/2026-11-11/thumb/2026-11-11_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-12": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-12_banker_net_1300.png",
+        "id": "1EpuH0JxHllvzleQ7q_jaHJATBttoRFv4",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1EpuH0JxHllvzleQ7q_jaHJATBttoRFv4",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1EpuH0JxHllvzleQ7q_jaHJATBttoRFv4&sz=s400",
+        "path": "images/2026-11-12/2026-11-12_banker_net_1300.png",
+        "thumb": "images/2026-11-12/thumb/2026-11-12_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-12_banker_open_1300.png",
+        "id": "1HjTJVq_dcEI92qP1T1FTvJTR9VrA-PpG",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1HjTJVq_dcEI92qP1T1FTvJTR9VrA-PpG",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1HjTJVq_dcEI92qP1T1FTvJTR9VrA-PpG&sz=s400",
+        "path": "images/2026-11-12/2026-11-12_banker_open_1300.png",
+        "thumb": "images/2026-11-12/thumb/2026-11-12_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-12_datastudio_2000.png",
+        "id": "1tbrjEFJ4DKnrer0S_BiyyC4BVAVeSdQw",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1tbrjEFJ4DKnrer0S_BiyyC4BVAVeSdQw",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1tbrjEFJ4DKnrer0S_BiyyC4BVAVeSdQw&sz=s400",
+        "path": "images/2026-11-12/2026-11-12_datastudio_2000.png",
+        "thumb": "images/2026-11-12/thumb/2026-11-12_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-13": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-13_banker_net_1300.png",
+        "id": "15tH78m_W8u3ZIC4y-meGE5FlmQDOKJZc",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=15tH78m_W8u3ZIC4y-meGE5FlmQDOKJZc",
+        "thumbnail": "https://drive.google.com/thumbnail?id=15tH78m_W8u3ZIC4y-meGE5FlmQDOKJZc&sz=s400",
+        "path": "images/2026-11-13/2026-11-13_banker_net_1300.png",
+        "thumb": "images/2026-11-13/thumb/2026-11-13_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-13_banker_open_1300.png",
+        "id": "1dH0II--YJOLhSTpw1y1-bFSc5UP_Als4",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1dH0II--YJOLhSTpw1y1-bFSc5UP_Als4",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1dH0II--YJOLhSTpw1y1-bFSc5UP_Als4&sz=s400",
+        "path": "images/2026-11-13/2026-11-13_banker_open_1300.png",
+        "thumb": "images/2026-11-13/thumb/2026-11-13_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-13_datastudio_2000.png",
+        "id": "1yOF7295tLbPRPD2PMlJRgL8_OUjq99TC",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1yOF7295tLbPRPD2PMlJRgL8_OUjq99TC",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1yOF7295tLbPRPD2PMlJRgL8_OUjq99TC&sz=s400",
+        "path": "images/2026-11-13/2026-11-13_datastudio_2000.png",
+        "thumb": "images/2026-11-13/thumb/2026-11-13_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-16": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-16_banker_net_1300.png",
+        "id": "1TitB2-pTLNsVUWmopbEDTB0gYkktHRTM",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1TitB2-pTLNsVUWmopbEDTB0gYkktHRTM",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1TitB2-pTLNsVUWmopbEDTB0gYkktHRTM&sz=s400",
+        "path": "images/2026-11-16/2026-11-16_banker_net_1300.png",
+        "thumb": "images/2026-11-16/thumb/2026-11-16_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-16_banker_open_1300.png",
+        "id": "1vgc_RkN6GEed3jWJiztpSCgWUGPdQnZK",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1vgc_RkN6GEed3jWJiztpSCgWUGPdQnZK",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1vgc_RkN6GEed3jWJiztpSCgWUGPdQnZK&sz=s400",
+        "path": "images/2026-11-16/2026-11-16_banker_open_1300.png",
+        "thumb": "images/2026-11-16/thumb/2026-11-16_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-16_datastudio_2000.png",
+        "id": "1Cvf-Q_vVAz8cJnT8swdbfN8Vpo_czDq5",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1Cvf-Q_vVAz8cJnT8swdbfN8Vpo_czDq5",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1Cvf-Q_vVAz8cJnT8swdbfN8Vpo_czDq5&sz=s400",
+        "path": "images/2026-11-16/2026-11-16_datastudio_2000.png",
+        "thumb": "images/2026-11-16/thumb/2026-11-16_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-17": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-17_banker_net_1300.png",
+        "id": "1LubFEXlJIK3Szctk4zmUArfdBchHYrCi",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1LubFEXlJIK3Szctk4zmUArfdBchHYrCi",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1LubFEXlJIK3Szctk4zmUArfdBchHYrCi&sz=s400",
+        "path": "images/2026-11-17/2026-11-17_banker_net_1300.png",
+        "thumb": "images/2026-11-17/thumb/2026-11-17_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-17_banker_open_1300.png",
+        "id": "1RSH4ZMJy2iz7VoSKr-dBB8ohlXsMMke5",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1RSH4ZMJy2iz7VoSKr-dBB8ohlXsMMke5",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1RSH4ZMJy2iz7VoSKr-dBB8ohlXsMMke5&sz=s400",
+        "path": "images/2026-11-17/2026-11-17_banker_open_1300.png",
+        "thumb": "images/2026-11-17/thumb/2026-11-17_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-17_datastudio_2000.png",
+        "id": "1S7zzXLqsE9-e6-T_lerga8xZt7IY7lP6",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1S7zzXLqsE9-e6-T_lerga8xZt7IY7lP6",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1S7zzXLqsE9-e6-T_lerga8xZt7IY7lP6&sz=s400",
+        "path": "images/2026-11-17/2026-11-17_datastudio_2000.png",
+        "thumb": "images/2026-11-17/thumb/2026-11-17_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-18": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-18_banker_net_1300.png",
+        "id": "17m-Ory2it5aOdV-z5tHrbAnNYFfdZfth",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=17m-Ory2it5aOdV-z5tHrbAnNYFfdZfth",
+        "thumbnail": "https://drive.google.com/thumbnail?id=17m-Ory2it5aOdV-z5tHrbAnNYFfdZfth&sz=s400",
+        "path": "images/2026-11-18/2026-11-18_banker_net_1300.png",
+        "thumb": "images/2026-11-18/thumb/2026-11-18_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-18_banker_open_1300.png",
+        "id": "166Qbhc0vNJvTVcQv5QqO-O7SyBtNjZqz",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=166Qbhc0vNJvTVcQv5QqO-O7SyBtNjZqz",
+        "thumbnail": "https://drive.google.com/thumbnail?id=166Qbhc0vNJvTVcQv5QqO-O7SyBtNjZqz&sz=s400",
+        "path": "images/2026-11-18/2026-11-18_banker_open_1300.png",
+        "thumb": "images/2026-11-18/thumb/2026-11-18_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-18_datastudio_2000.png",
+        "id": "1D1NrMYPik-usxjqcBEhatZDz8b2yI1pp",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1D1NrMYPik-usxjqcBEhatZDz8b2yI1pp",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1D1NrMYPik-usxjqcBEhatZDz8b2yI1pp&sz=s400",
+        "path": "images/2026-11-18/2026-11-18_datastudio_2000.png",
+        "thumb": "images/2026-11-18/thumb/2026-11-18_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-19": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-19_banker_net_1300.png",
+        "id": "1TiPGtnRdtuPbKTd7VZubw4gybxNvSolH",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1TiPGtnRdtuPbKTd7VZubw4gybxNvSolH",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1TiPGtnRdtuPbKTd7VZubw4gybxNvSolH&sz=s400",
+        "path": "images/2026-11-19/2026-11-19_banker_net_1300.png",
+        "thumb": "images/2026-11-19/thumb/2026-11-19_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-19_banker_open_1300.png",
+        "id": "1sqA-kAMGJ9Y7hALpSy6ban5IY07zhfTJ",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1sqA-kAMGJ9Y7hALpSy6ban5IY07zhfTJ",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1sqA-kAMGJ9Y7hALpSy6ban5IY07zhfTJ&sz=s400",
+        "path": "images/2026-11-19/2026-11-19_banker_open_1300.png",
+        "thumb": "images/2026-11-19/thumb/2026-11-19_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-19_datastudio_2000.png",
+        "id": "1-MGLFRLA9cBQZwvhbtG5oU4mev-NX4jx",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1-MGLFRLA9cBQZwvhbtG5oU4mev-NX4jx",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1-MGLFRLA9cBQZwvhbtG5oU4mev-NX4jx&sz=s400",
+        "path": "images/2026-11-19/2026-11-19_datastudio_2000.png",
+        "thumb": "images/2026-11-19/thumb/2026-11-19_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-20": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-20_banker_net_1300.png",
+        "id": "1KLd2Im4-Nlo0REjDC3C1MnyZNHOmk985",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1KLd2Im4-Nlo0REjDC3C1MnyZNHOmk985",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1KLd2Im4-Nlo0REjDC3C1MnyZNHOmk985&sz=s400",
+        "path": "images/2026-11-20/2026-11-20_banker_net_1300.png",
+        "thumb": "images/2026-11-20/thumb/2026-11-20_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-20_banker_open_1300.png",
+        "id": "1O7gSgbKM06nVwrNfNMxV7YFs0drivlcd",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1O7gSgbKM06nVwrNfNMxV7YFs0drivlcd",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1O7gSgbKM06nVwrNfNMxV7YFs0drivlcd&sz=s400",
+        "path": "images/2026-11-20/2026-11-20_banker_open_1300.png",
+        "thumb": "images/2026-11-20/thumb/2026-11-20_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-20_datastudio_2000.png",
+        "id": "1_XIJpL-lWkaJD3-tkHc60a7GpmTCaSqa",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1_XIJpL-lWkaJD3-tkHc60a7GpmTCaSqa",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1_XIJpL-lWkaJD3-tkHc60a7GpmTCaSqa&sz=s400",
+        "path": "images/2026-11-20/2026-11-20_datastudio_2000.png",
+        "thumb": "images/2026-11-20/thumb/2026-11-20_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-23": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-23_banker_net_1300.png",
+        "id": "1V0Gh8twlQN_NsAsgbVe4GBicPD8xQ7CR",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1V0Gh8twlQN_NsAsgbVe4GBicPD8xQ7CR",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1V0Gh8twlQN_NsAsgbVe4GBicPD8xQ7CR&sz=s400",
+        "path": "images/2026-11-23/2026-11-23_banker_net_1300.png",
+        "thumb": "images/2026-11-23/thumb/2026-11-23_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-23_banker_open_1300.png",
+        "id": "1xJFxWd4v4QGfsG2ms7F0vTGGIiBBiwC4",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1xJFxWd4v4QGfsG2ms7F0vTGGIiBBiwC4",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1xJFxWd4v4QGfsG2ms7F0vTGGIiBBiwC4&sz=s400",
+        "path": "images/2026-11-23/2026-11-23_banker_open_1300.png",
+        "thumb": "images/2026-11-23/thumb/2026-11-23_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-23_datastudio_2000.png",
+        "id": "18eH0fYTdzKVFyIGgUEnjjQOgbUXzkS0e",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=18eH0fYTdzKVFyIGgUEnjjQOgbUXzkS0e",
+        "thumbnail": "https://drive.google.com/thumbnail?id=18eH0fYTdzKVFyIGgUEnjjQOgbUXzkS0e&sz=s400",
+        "path": "images/2026-11-23/2026-11-23_datastudio_2000.png",
+        "thumb": "images/2026-11-23/thumb/2026-11-23_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-24": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-24_banker_net_1300.png",
+        "id": "1ogR18VnoT3CTykOO1KGM3a5-UygjAuBs",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1ogR18VnoT3CTykOO1KGM3a5-UygjAuBs",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1ogR18VnoT3CTykOO1KGM3a5-UygjAuBs&sz=s400",
+        "path": "images/2026-11-24/2026-11-24_banker_net_1300.png",
+        "thumb": "images/2026-11-24/thumb/2026-11-24_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-24_banker_open_1300.png",
+        "id": "1kt1s69_adVR3bcLD3rN1qE2IXlmRFZHI",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1kt1s69_adVR3bcLD3rN1qE2IXlmRFZHI",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1kt1s69_adVR3bcLD3rN1qE2IXlmRFZHI&sz=s400",
+        "path": "images/2026-11-24/2026-11-24_banker_open_1300.png",
+        "thumb": "images/2026-11-24/thumb/2026-11-24_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-24_datastudio_2000.png",
+        "id": "1aKtfzdr_kOw4vIFBKjjr7Jk7MYCFg_Pf",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1aKtfzdr_kOw4vIFBKjjr7Jk7MYCFg_Pf",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1aKtfzdr_kOw4vIFBKjjr7Jk7MYCFg_Pf&sz=s400",
+        "path": "images/2026-11-24/2026-11-24_datastudio_2000.png",
+        "thumb": "images/2026-11-24/thumb/2026-11-24_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-25": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-25_banker_net_1300.png",
+        "id": "1ybEpMqxQ-N3Wc1EtP1XyqvZ7Z0ij2mBq",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1ybEpMqxQ-N3Wc1EtP1XyqvZ7Z0ij2mBq",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1ybEpMqxQ-N3Wc1EtP1XyqvZ7Z0ij2mBq&sz=s400",
+        "path": "images/2026-11-25/2026-11-25_banker_net_1300.png",
+        "thumb": "images/2026-11-25/thumb/2026-11-25_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-25_banker_open_1300.png",
+        "id": "1IzhwEAx0VCfaVK8fLenEuFCU8NFuHsYC",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1IzhwEAx0VCfaVK8fLenEuFCU8NFuHsYC",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1IzhwEAx0VCfaVK8fLenEuFCU8NFuHsYC&sz=s400",
+        "path": "images/2026-11-25/2026-11-25_banker_open_1300.png",
+        "thumb": "images/2026-11-25/thumb/2026-11-25_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-25_datastudio_2000.png",
+        "id": "16T3PUPODEl-vbeDARLYanCQr9yvdMg0J",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=16T3PUPODEl-vbeDARLYanCQr9yvdMg0J",
+        "thumbnail": "https://drive.google.com/thumbnail?id=16T3PUPODEl-vbeDARLYanCQr9yvdMg0J&sz=s400",
+        "path": "images/2026-11-25/2026-11-25_datastudio_2000.png",
+        "thumb": "images/2026-11-25/thumb/2026-11-25_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-26": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-26_banker_net_1300.png",
+        "id": "15x11S6iPMTRKuEwqykTfx-0U1sQCK5MI",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=15x11S6iPMTRKuEwqykTfx-0U1sQCK5MI",
+        "thumbnail": "https://drive.google.com/thumbnail?id=15x11S6iPMTRKuEwqykTfx-0U1sQCK5MI&sz=s400",
+        "path": "images/2026-11-26/2026-11-26_banker_net_1300.png",
+        "thumb": "images/2026-11-26/thumb/2026-11-26_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-26_banker_open_1300.png",
+        "id": "1tNNbxLsUw_GrRJol2ZXcfi_X-53sTFdF",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1tNNbxLsUw_GrRJol2ZXcfi_X-53sTFdF",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1tNNbxLsUw_GrRJol2ZXcfi_X-53sTFdF&sz=s400",
+        "path": "images/2026-11-26/2026-11-26_banker_open_1300.png",
+        "thumb": "images/2026-11-26/thumb/2026-11-26_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-26_datastudio_2000.png",
+        "id": "1F-rEFjsuX8EfxxDppnlNkqgAtAom1IMl",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1F-rEFjsuX8EfxxDppnlNkqgAtAom1IMl",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1F-rEFjsuX8EfxxDppnlNkqgAtAom1IMl&sz=s400",
+        "path": "images/2026-11-26/2026-11-26_datastudio_2000.png",
+        "thumb": "images/2026-11-26/thumb/2026-11-26_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-27": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-27_banker_net_1300.png",
+        "id": "1clmkncbPrz3QWaBw5Frq0Thjto0qxfT-",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1clmkncbPrz3QWaBw5Frq0Thjto0qxfT-",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1clmkncbPrz3QWaBw5Frq0Thjto0qxfT-&sz=s400",
+        "path": "images/2026-11-27/2026-11-27_banker_net_1300.png",
+        "thumb": "images/2026-11-27/thumb/2026-11-27_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-27_banker_open_1300.png",
+        "id": "15EHRSEg9k22EcInpvWs5WUprnD5D3xLW",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=15EHRSEg9k22EcInpvWs5WUprnD5D3xLW",
+        "thumbnail": "https://drive.google.com/thumbnail?id=15EHRSEg9k22EcInpvWs5WUprnD5D3xLW&sz=s400",
+        "path": "images/2026-11-27/2026-11-27_banker_open_1300.png",
+        "thumb": "images/2026-11-27/thumb/2026-11-27_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-27_datastudio_2000.png",
+        "id": "1utBgVvxJcaBx1c0GbqnATCRhjFztvJl9",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1utBgVvxJcaBx1c0GbqnATCRhjFztvJl9",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1utBgVvxJcaBx1c0GbqnATCRhjFztvJl9&sz=s400",
+        "path": "images/2026-11-27/2026-11-27_datastudio_2000.png",
+        "thumb": "images/2026-11-27/thumb/2026-11-27_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-11-30": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-11-30_banker_net_1300.png",
+        "id": "1EFj9jcYh9bk26gMDXrmZJQHSmpXyQDqx",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1EFj9jcYh9bk26gMDXrmZJQHSmpXyQDqx",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1EFj9jcYh9bk26gMDXrmZJQHSmpXyQDqx&sz=s400",
+        "path": "images/2026-11-30/2026-11-30_banker_net_1300.png",
+        "thumb": "images/2026-11-30/thumb/2026-11-30_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-11-30_banker_open_1300.png",
+        "id": "1S3eJygL-wbOrFuD9QnZ-tsdcbdQVVOxa",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1S3eJygL-wbOrFuD9QnZ-tsdcbdQVVOxa",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1S3eJygL-wbOrFuD9QnZ-tsdcbdQVVOxa&sz=s400",
+        "path": "images/2026-11-30/2026-11-30_banker_open_1300.png",
+        "thumb": "images/2026-11-30/thumb/2026-11-30_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-11-30_datastudio_2000.png",
+        "id": "164zG_2sliwsKGqkZD1k4fpMXP1fvihZ9",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=164zG_2sliwsKGqkZD1k4fpMXP1fvihZ9",
+        "thumbnail": "https://drive.google.com/thumbnail?id=164zG_2sliwsKGqkZD1k4fpMXP1fvihZ9&sz=s400",
+        "path": "images/2026-11-30/2026-11-30_datastudio_2000.png",
+        "thumb": "images/2026-11-30/thumb/2026-11-30_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-12-01": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-12-01_banker_net_1300.png",
+        "id": "1fmbzF-aKtYr2YBVtIJRU0bzcgrlW0aYj",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1fmbzF-aKtYr2YBVtIJRU0bzcgrlW0aYj",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1fmbzF-aKtYr2YBVtIJRU0bzcgrlW0aYj&sz=s400",
+        "path": "images/2026-12-01/2026-12-01_banker_net_1300.png",
+        "thumb": "images/2026-12-01/thumb/2026-12-01_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-12-01_banker_open_1300.png",
+        "id": "1Dk8IqwZDC2m0nBEIFYC4qGvC3_OScAGf",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1Dk8IqwZDC2m0nBEIFYC4qGvC3_OScAGf",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1Dk8IqwZDC2m0nBEIFYC4qGvC3_OScAGf&sz=s400",
+        "path": "images/2026-12-01/2026-12-01_banker_open_1300.png",
+        "thumb": "images/2026-12-01/thumb/2026-12-01_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-12-01_datastudio_2000.png",
+        "id": "1urBd6awLpNnUuqrSLR1TmpCyEwX41aIk",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1urBd6awLpNnUuqrSLR1TmpCyEwX41aIk",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1urBd6awLpNnUuqrSLR1TmpCyEwX41aIk&sz=s400",
+        "path": "images/2026-12-01/2026-12-01_datastudio_2000.png",
+        "thumb": "images/2026-12-01/thumb/2026-12-01_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-12-02": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-12-02_banker_net_1300.png",
+        "id": "1EPyDjsGTzXGexVsefqgHU0c00_QpVFYK",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1EPyDjsGTzXGexVsefqgHU0c00_QpVFYK",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1EPyDjsGTzXGexVsefqgHU0c00_QpVFYK&sz=s400",
+        "path": "images/2026-12-02/2026-12-02_banker_net_1300.png",
+        "thumb": "images/2026-12-02/thumb/2026-12-02_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-12-02_banker_open_1300.png",
+        "id": "1lewE1GPJ4pT4DF58LDMSkJL06vQtI5Op",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1lewE1GPJ4pT4DF58LDMSkJL06vQtI5Op",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1lewE1GPJ4pT4DF58LDMSkJL06vQtI5Op&sz=s400",
+        "path": "images/2026-12-02/2026-12-02_banker_open_1300.png",
+        "thumb": "images/2026-12-02/thumb/2026-12-02_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-12-02_datastudio_2000.png",
+        "id": "1howJZzfKHMwsh3fWMG23jhRaff_4sfcK",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1howJZzfKHMwsh3fWMG23jhRaff_4sfcK",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1howJZzfKHMwsh3fWMG23jhRaff_4sfcK&sz=s400",
+        "path": "images/2026-12-02/2026-12-02_datastudio_2000.png",
+        "thumb": "images/2026-12-02/thumb/2026-12-02_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-12-03": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-12-03_banker_net_1300.png",
+        "id": "12bb4qqkM9RnnpZOoRVnCsnLmsB_FkeEd",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=12bb4qqkM9RnnpZOoRVnCsnLmsB_FkeEd",
+        "thumbnail": "https://drive.google.com/thumbnail?id=12bb4qqkM9RnnpZOoRVnCsnLmsB_FkeEd&sz=s400",
+        "path": "images/2026-12-03/2026-12-03_banker_net_1300.png",
+        "thumb": "images/2026-12-03/thumb/2026-12-03_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-12-03_banker_open_1300.png",
+        "id": "12qSQd_zlrlu25N-QECeojUd9gLBhcGxI",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=12qSQd_zlrlu25N-QECeojUd9gLBhcGxI",
+        "thumbnail": "https://drive.google.com/thumbnail?id=12qSQd_zlrlu25N-QECeojUd9gLBhcGxI&sz=s400",
+        "path": "images/2026-12-03/2026-12-03_banker_open_1300.png",
+        "thumb": "images/2026-12-03/thumb/2026-12-03_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-12-03_datastudio_2000.png",
+        "id": "1Y0h7AiKapFvKugBxgIxRor1Gzae-VOCc",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1Y0h7AiKapFvKugBxgIxRor1Gzae-VOCc",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1Y0h7AiKapFvKugBxgIxRor1Gzae-VOCc&sz=s400",
+        "path": "images/2026-12-03/2026-12-03_datastudio_2000.png",
+        "thumb": "images/2026-12-03/thumb/2026-12-03_datastudio_2000.jpg"
+      }
+    ]
+  },
+  "2026-12-04": {
+    "count": 3,
+    "images": [
+      {
+        "name": "2026-12-04_banker_net_1300.png",
+        "id": "1ltHSmO3hW6ZG6AWt-SMV7b9vmCBv7C5o",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1ltHSmO3hW6ZG6AWt-SMV7b9vmCBv7C5o",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1ltHSmO3hW6ZG6AWt-SMV7b9vmCBv7C5o&sz=s400",
+        "path": "images/2026-12-04/2026-12-04_banker_net_1300.png",
+        "thumb": "images/2026-12-04/thumb/2026-12-04_banker_net_1300.jpg"
+      },
+      {
+        "name": "2026-12-04_banker_open_1300.png",
+        "id": "1us3358w6hI6uDKux9L4jOOaKj9PdWLfd",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1us3358w6hI6uDKux9L4jOOaKj9PdWLfd",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1us3358w6hI6uDKux9L4jOOaKj9PdWLfd&sz=s400",
+        "path": "images/2026-12-04/2026-12-04_banker_open_1300.png",
+        "thumb": "images/2026-12-04/thumb/2026-12-04_banker_open_1300.jpg"
+      },
+      {
+        "name": "2026-12-04_datastudio_2000.png",
+        "id": "1hFRUA2hsHp99u88pVwN4aFMEIjLW6qPd",
+        "mimeType": "image/png",
+        "created": "",
+        "url": "https://drive.google.com/uc?export=view&id=1hFRUA2hsHp99u88pVwN4aFMEIjLW6qPd",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1hFRUA2hsHp99u88pVwN4aFMEIjLW6qPd&sz=s400",
+        "path": "images/2026-12-04/2026-12-04_datastudio_2000.png",
+        "thumb": "images/2026-12-04/thumb/2026-12-04_datastudio_2000.jpg"
+      }
+    ]
   }
 }
